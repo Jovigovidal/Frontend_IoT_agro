@@ -8,7 +8,7 @@ import { Observable } from 'rxjs';
 export class ApiService {
   
   private baseUrl = "https://ebenezeriot.share.zrok.io/api"; 
-  
+  //private baseUrl = "http://192.168.1.90/api"; // Cambia esto a la URL de tu API
   // 🛡️ CABECERAS OBLIGATORIAS PARA ZROK/NGROK
   // Esto evita que Zrok devuelva una pantalla HTML de advertencia en lugar de tus datos
   private headersTubo = new HttpHeaders({
